@@ -1,0 +1,1 @@
+Read project docs, inspect code, current schema and working features before incremental changes. Preserve data, use explicit migrations, keep paths relative, update offline cache versions and test recovery. Avoid rewrites.

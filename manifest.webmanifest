@@ -1,0 +1,9 @@
+{
+  "name": "RecallOS",
+  "short_name": "RecallOS",
+  "start_url": "./",
+  "display": "standalone",
+  "theme_color": "#6252db",
+  "background_color": "#ffffff",
+  "icons": [{ "src": "icon.svg", "type": "image/svg+xml", "sizes": "any" }]
+}
